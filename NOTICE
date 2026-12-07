@@ -1,0 +1,10 @@
+emir-iso20022-upi-gate
+Copyright 2026 TOKQOR Systems
+
+This product includes software developed for deterministic ESMA/FCA EMIR Refit
+ISO 20022 auth.030 Derivatives XML, UTI/LEI mod-97, ANNA DSB UPI, and
+ISDA CDM trade-state/lifecycle reconciliation validation.
+
+Licensed under the Apache License, Version 2.0 (see LICENSE) and subject to
+commercial enterprise terms for organizations >=200 employees or >=$10M ARR
+(see LICENSE-COMMERCIAL.md).
