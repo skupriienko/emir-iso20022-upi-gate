@@ -2,8 +2,8 @@
 
 from __future__ import annotations
 
-from emir_iso20022_upi_gate.engine import validate_auth030_xml
-from emir_iso20022_upi_gate.models import CdmTradeState
+from emir_upi.engine import validate_auth030_xml
+from emir_upi.models import CdmTradeState
 from tests.unit.test_emir_rules import VALID_AUTH030_XML, VALID_LEI_2, VALID_UPI, VALID_UTI
 
 

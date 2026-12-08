@@ -2,7 +2,7 @@
 
 from __future__ import annotations
 
-from emir_iso20022_upi_gate.engine import (
+from emir_upi.engine import (
     compute_lei_check_digits,
     compute_upi_check_digit,
     reconcile_cdm_lifecycle,
@@ -12,7 +12,7 @@ from emir_iso20022_upi_gate.engine import (
     validate_uti,
     verify_canonical_receipt,
 )
-from emir_iso20022_upi_gate.models import CdmBusinessEvent, CdmTradeState
+from emir_upi.models import CdmBusinessEvent, CdmTradeState
 
 VALID_LEI_1 = "5493001KJTIIGC8Y1R" + compute_lei_check_digits("5493001KJTIIGC8Y1R")
 VALID_LEI_2 = "529900T8BM49AURSDO" + compute_lei_check_digits("529900T8BM49AURSDO")

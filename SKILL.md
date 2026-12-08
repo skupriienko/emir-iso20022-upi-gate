@@ -1,9 +1,9 @@
 ---
-name: emir-iso20022-upi-gate
+name: emir-upi
 description: Deterministic ESMA/FCA EMIR Refit ISO 20022 auth.030 Derivatives XML, UTI/LEI mod-97, ANNA DSB UPI, and ISDA CDM lifecycle reconciliation gate.
 ---
 
-# emir-iso20022-upi-gate
+# emir-upi
 
 Validate ESMA/FCA EMIR Refit ISO 20022 `auth.030` derivatives XML reports, ISO 17442 LEIs, ISO 23897 UTIs, ISO 4914 ANNA DSB UPIs, and ISDA CDM lifecycle transitions with zero runtime dependencies.
 
@@ -11,16 +11,16 @@ Validate ESMA/FCA EMIR Refit ISO 20022 `auth.030` derivatives XML reports, ISO 1
 
 ```bash
 # Validate an ISO 20022 auth.030 XML report
-emir-iso20022-upi-gate validate report.xml --format json
+emir-upi validate report.xml --format json
 
 # Check LEI (mod-97), UTI (ISO 23897), and UPI (ISO 4914)
-emir-iso20022-upi-gate check-ids --lei 5493001KJTIIGC8Y1R12 --uti 5493001KJTIIGC8Y1R12TX001 --upi QZ1234567891
+emir-upi check-ids --lei 5493001KJTIIGC8Y1R12 --uti 5493001KJTIIGC8Y1R12TX001 --upi QZ1234567891
 
 # Reconcile EMIR Action/Event with ISDA CDM state
-emir-iso20022-upi-gate reconcile-cdm --action NEWT --event TRAD --prior-state None
+emir-upi reconcile-cdm --action NEWT --event TRAD --prior-state None
 
 # Start MCP stdio JSON-RPC 2.0 server (protocol 2026-07-28)
-emir-iso20022-upi-gate-mcp
+emir-upi-mcp
 ```
 
 ## Deterministic Rules

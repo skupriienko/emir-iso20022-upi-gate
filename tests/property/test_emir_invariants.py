@@ -5,7 +5,7 @@ from __future__ import annotations
 import random
 import string
 
-from emir_iso20022_upi_gate.engine import (
+from emir_upi.engine import (
     compute_lei_check_digits,
     compute_upi_check_digit,
     validate_auth030_xml,

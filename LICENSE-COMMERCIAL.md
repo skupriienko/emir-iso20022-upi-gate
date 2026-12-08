@@ -1,8 +1,8 @@
-# Commercial License — emir-iso20022-upi-gate
+# Commercial License — emir-upi
 
 ## Dual-Licensing Summary
 
-`emir-iso20022-upi-gate` is available under two licensing models:
+`emir-upi` is available under two licensing models:
 
 1. **Community / Small-Organization Tier (Free)**
    - Available at no charge under the Apache License 2.0 for individuals, open-source projects,
@@ -16,7 +16,7 @@
      without any network call-home or telemetry.
    - Key format: `EMIR-ENT-V1.<base64url_payload>.<hmac_sha256_hex>`
    - Set via environment variable `EMIR_ISO20022_UPI_GATE_LICENSE_KEY` or `--license-key` CLI
-     flag, or stored at `~/.config/emir-iso20022-upi-gate/license.key`.
+     flag, or stored at `~/.config/emir-upi/license.key`.
 
 ## Offline Verification Guarantees
 

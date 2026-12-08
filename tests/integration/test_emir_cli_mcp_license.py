@@ -7,10 +7,10 @@ import io
 import json
 from pathlib import Path
 
-from emir_iso20022_upi_gate.cli import main as cli_main
-from emir_iso20022_upi_gate.engine import validate_auth030_xml
-from emir_iso20022_upi_gate.license_guard import check_license_status, create_license_key
-from emir_iso20022_upi_gate.mcp_server import MCP_PROTOCOL_VERSION, serve_stdio
+from emir_upi.cli import main as cli_main
+from emir_upi.engine import validate_auth030_xml
+from emir_upi.license_guard import check_license_status, create_license_key
+from emir_upi.mcp_server import MCP_PROTOCOL_VERSION, serve_stdio
 from tests.unit.test_emir_rules import VALID_AUTH030_XML, VALID_LEI_1, VALID_UPI, VALID_UTI
 
 

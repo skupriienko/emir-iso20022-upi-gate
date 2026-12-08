@@ -1,4 +1,4 @@
-"""Data models for emir-iso20022-upi-gate."""
+"""Data models for emir-upi."""
 
 from __future__ import annotations
 

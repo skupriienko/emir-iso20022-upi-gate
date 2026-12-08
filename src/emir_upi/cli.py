@@ -1,4 +1,4 @@
-"""CLI entrypoint for emir-iso20022-upi-gate."""
+"""CLI entrypoint for emir-upi."""
 
 from __future__ import annotations
 
@@ -22,7 +22,7 @@ from .models import CdmTradeState
 
 def _build_parser() -> argparse.ArgumentParser:
     parser = argparse.ArgumentParser(
-        prog="emir-iso20022-upi-gate",
+        prog="emir-upi",
         description="ESMA/FCA EMIR Refit ISO 20022 auth.030, UTI/LEI, UPI & ISDA CDM gate",
     )
     sub = parser.add_subparsers(dest="command", required=True)

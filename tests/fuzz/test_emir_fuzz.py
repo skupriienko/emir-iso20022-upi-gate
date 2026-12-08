@@ -5,8 +5,8 @@ from __future__ import annotations
 import random
 import string
 
-from emir_iso20022_upi_gate.engine import validate_auth030_xml
-from emir_iso20022_upi_gate.mcp_server import MAX_PAYLOAD_BYTES, handle_raw_line
+from emir_upi.engine import validate_auth030_xml
+from emir_upi.mcp_server import MAX_PAYLOAD_BYTES, handle_raw_line
 
 
 def test_fuzz_xxe_doctype_rejected() -> None:

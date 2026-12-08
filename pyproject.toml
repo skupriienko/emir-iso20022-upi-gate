@@ -3,9 +3,9 @@ requires = ["setuptools>=68.0"]
 build-backend = "setuptools.build_meta"
 
 [project]
-name = "emir-iso20022-upi-gate"
-version = "0.1.0"
-description = "Deterministic ESMA/FCA EMIR Refit ISO 20022 auth.030 Derivatives XML, UTI/LEI mod-97, ANNA DSB UPI, and ISDA CDM lifecycle reconciliation gate."
+name = "emir-upi"
+version = "0.1.1"
+description = "Stop ESMA/FCA EMIR Refit trade repository rejections before T+1 deadlines. Validates ISO 20022 auth.030 XML, UTI/LEI mod-97, ANNA DSB UPI check digits, and ISDA CDM reconciliation."
 readme = "README.md"
 license = { text = "Apache-2.0" }
 requires-python = ">=3.11"
@@ -23,8 +23,8 @@ classifiers = [
 ]
 
 [project.scripts]
-emir-iso20022-upi-gate = "emir_iso20022_upi_gate.cli:main"
-emir-iso20022-upi-gate-mcp = "emir_iso20022_upi_gate.mcp_server:main"
+emir-upi = "emir_upi.cli:main"
+emir-upi-mcp = "emir_upi.mcp_server:main"
 
 [tool.setuptools.packages.find]
 where = ["src"]
@@ -46,3 +46,7 @@ strict = true
 python_version = "3.11"
 warn_return_any = true
 warn_unused_configs = true
+
+[tool.mutmut]
+paths_to_mutate = ["src/emir_upi"]
+tests_dir = ["tests"]

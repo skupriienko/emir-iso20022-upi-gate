@@ -1,4 +1,4 @@
-"""MCP 2026-07-28 stdio JSON-RPC 2.0 server for emir-iso20022-upi-gate."""
+"""MCP 2026-07-28 stdio JSON-RPC 2.0 server for emir-upi."""
 
 from __future__ import annotations
 
@@ -18,7 +18,7 @@ from .license_guard import check_license_status
 from .models import CdmTradeState
 
 MCP_PROTOCOL_VERSION = "2026-07-28"
-SERVER_NAME = "emir-iso20022-upi-gate-mcp"
+SERVER_NAME = "emir-upi-mcp"
 SERVER_VERSION = "0.1.0"
 MAX_PAYLOAD_BYTES = 4 * 1024 * 1024  # 4 MiB payload guard
 

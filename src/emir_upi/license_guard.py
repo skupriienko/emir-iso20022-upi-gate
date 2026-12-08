@@ -1,4 +1,4 @@
-"""Offline commercial/community license guard for emir-iso20022-upi-gate."""
+"""Offline commercial/community license guard for emir-upi."""
 
 from __future__ import annotations
 
@@ -15,7 +15,7 @@ from typing import Any
 KEY_PREFIX = "EMIR-ENT-V1"
 ENV_LICENSE_KEY = "EMIR_ISO20022_UPI_GATE_LICENSE_KEY"
 ENV_LICENSE_SECRET = "EMIR_ISO20022_UPI_GATE_HMAC_SECRET"
-DEFAULT_PUBLIC_VERIFY_SECRET = "emir-iso20022-upi-gate-offline-v1-hmac-key"
+DEFAULT_PUBLIC_VERIFY_SECRET = "emir-upi-offline-v1-hmac-key"
 
 
 @dataclass(frozen=True, slots=True)
@@ -41,7 +41,7 @@ class LicenseStatus:
 
 def default_license_path() -> Path:
     """Return the default user-level license file path."""
-    return Path.home() / ".config" / "emir-iso20022-upi-gate" / "license.key"
+    return Path.home() / ".config" / "emir-upi" / "license.key"
 
 
 def _b64url_encode(raw: bytes) -> str:
