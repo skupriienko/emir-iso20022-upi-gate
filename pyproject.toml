@@ -1,10 +1,10 @@
 [build-system]
-requires = ["setuptools>=68.0"]
+requires = ["setuptools>=75.0.0"]
 build-backend = "setuptools.build_meta"
 
 [project]
 name = "emir-upi"
-version = "0.1.1"
+version = "0.1.2"
 description = "Stop ESMA/FCA EMIR Refit trade repository rejections before T+1 deadlines. Validates ISO 20022 auth.030 XML, UTI/LEI mod-97, ANNA DSB UPI check digits, and ISDA CDM reconciliation."
 readme = "README.md"
 license = { text = "Apache-2.0" }
@@ -50,3 +50,6 @@ warn_unused_configs = true
 [tool.mutmut]
 paths_to_mutate = ["src/emir_upi"]
 tests_dir = ["tests"]
+
+[tool.setuptools.package-data]
+emir_upi = ["py.typed"]

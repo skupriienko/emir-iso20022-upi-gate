@@ -11,3 +11,10 @@ build/
 venv/
 *.bak
 *.tmp
+
+.mutmut-cache
+mutants/
+rust/target/
+target/
+.coverage
+htmlcov/
